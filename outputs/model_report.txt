@@ -1,0 +1,35 @@
+
+====================================================
+  Titanic Survival Prediction — Evaluation Report
+====================================================
+
+  Model      : RandomForestClassifier
+  Test Size  : 179 samples
+  Accuracy   : 82.12%
+
+----------------------------------------------------
+  Classification Report
+----------------------------------------------------
+                  precision    recall  f1-score   support
+
+Did Not Survive       0.84      0.87      0.86       110
+       Survived       0.79      0.74      0.76        69
+
+       accuracy                           0.82       179
+      macro avg       0.82      0.81      0.81       179
+   weighted avg       0.82      0.82      0.82       179
+
+----------------------------------------------------
+  Confusion Matrix
+----------------------------------------------------
+  (Rows = Actual, Cols = Predicted)
+
+  [[96 14]
+   [18 51]]
+
+  True Negatives  (correctly predicted NOT survived) : 96
+  False Positives (predicted survived, actually not) : 14
+  False Negatives (predicted not survived, actually did): 18
+  True Positives  (correctly predicted survived)     : 51
+
+====================================================
