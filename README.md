@@ -1,4 +1,4 @@
-# 🚢 Titanic Survival Prediction
+#  Titanic Survival Prediction
 
 A complete end-to-end Machine Learning project predicting survival on the Titanic using Python, Pandas, and Scikit-Learn.
 
@@ -8,18 +8,18 @@ A complete end-to-end Machine Learning project predicting survival on the Titani
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project applies supervised machine learning to predict whether a passenger survived the Titanic disaster based on features like age, gender, passenger class, and more.
 
 **Key Results:**
-- ✅ Achieved **~82% accuracy** on test data
-- ✅ Used **Random Forest Classifier** as final model
-- ✅ Performed full EDA, feature engineering, and model evaluation
+-  Achieved **~82% accuracy** on test data
+-  Used **Random Forest Classifier** as final model
+-  Performed full EDA, feature engineering, and model evaluation
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 titanic-survival-prediction/
@@ -44,7 +44,7 @@ titanic-survival-prediction/
 
 ---
 
-## 🔍 Dataset
+##  Dataset
 
 - **Source:** [Kaggle - Titanic Dataset](https://www.kaggle.com/c/titanic/data)
 - **Size:** 891 passengers, 12 features
@@ -63,7 +63,7 @@ titanic-survival-prediction/
 
 ---
 
-## ⚙️ How to Run
+##  How to Run
 
 ### 1. Clone the repository
 ```bash
@@ -88,7 +88,7 @@ jupyter notebook notebooks/titanic_analysis.ipynb
 
 ---
 
-## 📊 Results
+##  Results
 
 | Model | Accuracy |
 |-------|----------|
@@ -98,7 +98,7 @@ jupyter notebook notebooks/titanic_analysis.ipynb
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Python 3.9+**
 - **Pandas** - Data manipulation
@@ -108,15 +108,14 @@ jupyter notebook notebooks/titanic_analysis.ipynb
 
 ---
 
-## 👤 Author
+##  Author
 
-**[Your Name]**
-- 📧 your.email@example.com
-- 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
-- 🐙 [GitHub](https://github.com/yourusername)
+**Ahmad Abdal**
+-  [LinkedIn]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/ahmad-abdal-a85647375/))
+-  [GitHub]([https://github.com/yourusername](https://github.com/abdal2007))
 
 ---
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
